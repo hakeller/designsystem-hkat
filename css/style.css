@@ -1,29 +1,208 @@
-
+/* || General styles */
 
 body {
-	font-family: "Noto sans", sans-serif;
 	margin: 64px;
+	font-family: var(--type-font-family-heading, "Noto Sans");
+	font-family: var(--type-font-family-body, "Noto Sans");
 }
 
 p {
-	width:500px;
-	line-height: 125%;
+	font-family: "Fira Code", monospace;
+	width:700px;
+	line-height: 150%;
 }
 
 div {
 	display: inline-flex;
-	margin-bottom: 80px;
-	padding-top: 12px;
-	padding-bottom: 12px;
+	padding: 12px;
+	margin-bottom: 40px;
 	gap: 24px;
 
 }
 
+/* || Typography */
+
+h1 {
+	font-family: var(--type-font-family-heading, "Noto Sans");
+	font-size: var(--font-size-heading-h1, 60px);
+	font-style: normal;
+	font-weight: var(--type-font-weight-bold, 700);
+	line-height: var(--line-height-heading-h1, 72px); /* 120% */
+}
+
+h2 {
+	font-family: var(--type-font-family-heading, "Noto Sans");
+	font-size: var(--font-size-heading-h2, 48px);
+	font-style: normal;
+	font-weight: var(--type-font-weight-bold, 700);
+	line-height: var(--line-height-heading-h2, 56px); /* 116.667% */
+}
+
+h3 {
+	font-family: var(--type-font-family-heading, "Noto Sans");
+	font-size: var(--font-size-heading-h3, 40px);
+	font-style: normal;
+	font-weight: var(--type-font-weight-bold, 700);
+	line-height: var(--line-height-heading-h3, 48px); /* 120% */
+}
+
+h4 {
+	font-family: var(--type-font-family-heading, "Noto Sans");
+	font-size: var(--font-size-heading-h4, 32px);
+	font-style: normal;
+	font-weight: var(--type-font-weight-bold, 700);
+	line-height: var(--line-height-heading-h4, 40px); /* 125% */
+}
+
+h5 {
+	font-family: var(--type-font-family-heading, "Noto Sans");
+	font-size: var(--font-size-heading-h5, 24px);
+	font-style: normal;
+	font-weight: var(--type-font-weight-bold, 700);
+	line-height: var(--line-height-heading-h5, 28px); /* 116.667% */
+	margin-top:24px;
+	margin-bottom: 24px;
+    padding:0
+}
+
+h6 {
+	font-family: var(--type-font-family-heading, "Noto Sans");
+	font-size: var(--font-size-heading-h6, 20px);
+	font-style: normal;
+	font-weight: var(--type-font-weight-bold, 700);
+	line-height: var(--line-height-heading-h6, 24px); /* 120% */
+}
+
+p.body-xs {
+	font-family: var(--type-font-family-body, "Noto Sans");
+	font-size: var(--font-size-body-xs, 12px);
+	font-style: normal;
+	font-weight: var(--type-font-weight-regular, 400);
+	line-height: var(--line-height-body-xs, 14px); /* 116.667% */
+}
+
+p.body-sm {
+	font-family: var(--type-font-family-body, "Noto Sans");
+	font-size: var(--font-size-body-sm, 14px);
+	font-style: normal;
+	font-weight: var(--type-font-weight-regular, 400);
+	line-height: var(--line-height-body-sm, 16px); /* 114.286% */
+}
+
+p.body-sm-link {
+	font-family: var(--type-font-family-body, "Noto Sans");
+	font-size: var(--font-size-body-sm, 14px);
+	font-style: normal;
+	font-weight: var(--type-font-weight-regular, 400);
+	line-height: var(--line-height-body-sm, 16px); /* 114.286% */
+	text-decoration-line: underline;
+	text-decoration-style: solid;
+	text-decoration-skip-ink: auto;
+	text-decoration-thickness: auto;
+	text-underline-offset: auto;
+	text-underline-position: from-font;
+}
+
+p.body-sm-medium {
+	font-family: var(--type-font-family-body, "Noto Sans");
+	font-size: var(--font-size-body-sm, 14px);
+	font-style: normal;
+	font-weight: var(--type-font-weight-medium, 500);
+	line-height: var(--line-height-body-sm, 16px); /* 114.286% */
+}
+
+p.body-sm-semibold {
+	font-family: var(--type-font-family-body, "Noto Sans");
+	font-size: var(--font-size-body-sm, 14px);
+	font-style: normal;
+	font-weight: var(--type-font-weight-semibold, 600);
+	line-height: var(--line-height-body-sm, 16px); /* 114.286% */
+}
+
+p.body-md {
+	font-family: var(--type-font-family-body, "Noto Sans");
+	font-size: var(--font-size-body-md, 16px);
+	font-style: normal;
+	font-weight: var(--type-font-weight-regular, 400);
+	line-height: var(--line-height-body-md, 20px); /* 125% */
+}
+
+p.body-md-link {
+	font-family: var(--type-font-family-body, "Noto Sans");
+	font-size: var(--font-size-body-md, 16px);
+	font-style: normal;
+	font-weight: var(--type-font-weight-regular, 400);
+	line-height: var(--line-height-body-md, 20px); /* 125% */
+	text-decoration-line: underline;
+	text-decoration-style: solid;
+	text-decoration-skip-ink: auto;
+	text-decoration-thickness: auto;
+	text-underline-offset: auto;
+	text-underline-position: from-font;
+}
+
+p.body-md-medium {
+	font-family: var(--type-font-family-body, "Noto Sans");
+	font-size: var(--font-size-body-md, 16px);
+	font-style: normal;
+	font-weight: var(--type-font-weight-medium, 500);
+	line-height: var(--line-height-body-md, 20px); /* 125% */
+}
+
+p.body-md-semibold {
+	font-family: var(--type-font-family-body, "Noto Sans");
+	font-size: var(--font-size-body-md, 16px);
+	font-style: normal;
+	font-weight: var(--type-font-weight-semibold, 600);
+	line-height: var(--line-height-body-md, 20px); /* 125% */
+}
+
+p.body-lg {
+	font-family: var(--type-font-family-body, "Noto Sans");
+	font-size: var(--font-size-body-lg, 20px);
+	font-style: normal;
+	font-weight: var(--type-font-weight-regular, 400);
+	line-height: var(--line-height-body-lg, 24px); /* 120% */
+}
+
+p.body-lg-link {
+	font-family: var(--type-font-family-body, "Noto Sans");
+	font-size: var(--font-size-body-lg, 20px);
+	font-style: normal;
+	font-weight: var(--type-font-weight-regular, 400);
+	line-height: var(--line-height-body-lg, 24px); /* 120% */
+	text-decoration-line: underline;
+	text-decoration-style: solid;
+	text-decoration-skip-ink: auto;
+	text-decoration-thickness: auto;
+	text-underline-offset: auto;
+	text-underline-position: from-font;
+}
+
+p.body-lg-medium {
+	font-family: var(--type-font-family-body, "Noto Sans");
+	font-size: var(--font-size-body-lg, 20px);
+	font-style: normal;
+	font-weight: var(--type-font-weight-medium, 500);
+	line-height: var(--line-height-body-lg, 24px); /* 120% */
+}
+
+p.body-lg-semibold {
+	font-family: var(--type-font-family-body, "Noto Sans");
+	font-size: var(--font-size-body-lg, 20px);
+	font-style: normal;
+	font-weight: var(--type-font-weight-semibold, 600);
+	line-height: var(--line-height-body-lg, 24px); /* 120% */
+}
+
+/* || Button component */
+
 button {
-	font-size: 16px;
-	font-style:normal;
-	font-weight:600;
-	line-height: 20px;
+	font-family: var(--type-font-family-body, "Noto Sans");
+	font-size: var(--font-size-body-md, 16px);
+	font-style: normal;
+	font-weight: var(--type-font-weight-semibold, 600);
+	line-height: var(--line-height-body-md, 20px); /* 125% */
 	display: inline-flex;
 	padding: 12px 24px;
 	justify-content: center;
@@ -47,6 +226,8 @@ button:disabled {
 	color: var(--color-text-on-disabled, #6B6B6B);
 	cursor: not-allowed;
 }
+
+/* || Primary button */
 
 button.solid-default { 
 	background: var(--color-surface-action-default);
@@ -103,6 +284,8 @@ button.outline-default:focus-visible {
 	background: var(--color-surface-primary, #FFF);
 	color: var(--color-text-primary, #1B1B1B);
 }
+
+/* || Action button */
 
 button.solid-primary {
 	background: var(--color-surface-action-primary, #1E75B1);
