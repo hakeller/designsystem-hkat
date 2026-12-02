@@ -9,7 +9,8 @@ body {
 	font-family: "Noto Sans", sans-serif;
 }
 
-p {
+
+.home {
 	font-family: "Fira Code", monospace;
 	width:700px;
 	line-height: 150%;
@@ -72,6 +73,7 @@ h4 {
 	font-style: normal;
 	font-weight: var(--type-font-weight-bold, 700);
 	line-height: var(--line-height-heading-h4, 40px); /* 125% */
+	margin: 0px;
 }
 
 h5 {
@@ -213,6 +215,15 @@ h6 {
 	line-height: var(--line-height-body-lg, 24px); /* 120% */
 }
 
+.helper {
+	font-family: var(--type-font-family-body, "Noto Sans");
+	font-size: var(--font-size-body-xs, 12px);
+	font-style: normal;
+	font-weight: var(--type-font-weight-regular, 400);
+	color: var(--color-text-helper, #6B6B6B);
+	margin: 0px;
+}
+
 /* || Input component */
 
 label {
@@ -240,9 +251,41 @@ label {
 	color: var(--color-text-helper, #6B6B6B);
 }
 
-input {
+.form {
+	display: flex;;
+	padding: 40px;
+	flex-direction: column;
+	align-items: flex-start;
+	gap: 24px;
+	border-radius: var(--border-radius-lg, 8px);
+	border: var(--border-width-sm, 1px) solid var(--color-border-secondary, #B5B5B5);
+	background: var(--color-surface-primary, #FFF);
+}
+
+.form-container {
 	display: flex;
-	min-width: 200px;
+	flex-direction: column;
+	align-items: flex-start;
+	gap: 40px;
+	align-self: stretch;
+}
+
+.form-row {
+	display: flex;
+	align-items: flex-start;
+	gap: 12px;
+	align-self: stretch;
+}
+
+.input-container {
+	display: flex;
+	flex-direction: column;
+	align-items: flex-start;
+	gap: 8px;
+}
+
+input.field {
+	display: flex;
 	padding: 12px;
 	align-items: center;
 	gap: 8px;
@@ -286,6 +329,15 @@ input:focus:required {
 	outline: var(--border-width-md, 2px) solid var(--color-border-focus, #1E75B1);
 	outline-offset: 2px;
 }
+
+.helper-text-container {
+	display: flex;
+	align-items: center;
+	gap: 8px;
+	align-self: stretch;
+	color: var(--color-icon-secondary, #505050);
+}
+	
 
 
 /* || Button component */
