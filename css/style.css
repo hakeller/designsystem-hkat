@@ -1,3 +1,12 @@
+body {
+	display: flex;
+	margin: 40px 64px;
+	flex-direction: column;
+	align-items: flex-start;
+	gap: 40px;
+	font-family: "Noto Sans", sans-serif;
+}
+
 /* || Typography */
 
 h1 {
@@ -174,16 +183,6 @@ h6 {
 
 /* || General styles */
 
-body {
-	display: flex;
-	margin: 40px 64px;
-	flex-direction: column;
-	align-items: flex-start;
-	gap: 40px;
-	font-family: var(--type-font-family-heading, "Noto Sans");
-	font-family: var(--type-font-family-body, "Noto Sans");
-}
-
 p {
 	font-family: "Fira Code", monospace;
 	width:700px;
@@ -214,6 +213,8 @@ i {
 	aspect-ratio: 1/1;
 }
 
+/* || Input component */
+
 label {
 	display: inline-flex;
 	align-items: center;
@@ -238,8 +239,6 @@ label {
 	content: ' (optional)';
 	color: var(--color-text-helper, #6B6B6B);
 }
-
-/* || Input component */
 
 input {
 	display: flex;
@@ -284,7 +283,6 @@ input:required {
 }
 
 input:focus:required {
-	border: 1px solid var(--color-border-action, #353535);
 	outline: var(--border-width-md, 2px) solid var(--color-border-focus, #1E75B1);
 	outline-offset: 2px;
 }
