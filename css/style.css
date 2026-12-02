@@ -1,3 +1,5 @@
+/* || General styles */
+
 body {
 	display: flex;
 	margin: 40px 64px;
@@ -5,6 +7,36 @@ body {
 	align-items: flex-start;
 	gap: 40px;
 	font-family: "Noto Sans", sans-serif;
+}
+
+p {
+	font-family: "Fira Code", monospace;
+	width:700px;
+	line-height: 150%;
+}
+
+div.horizontal {
+	display: inline-flex;
+	align-items: flex-start;
+	align-content: flex-start;
+	gap: 40px;
+	align-self: stretch;
+	flex-wrap: wrap;
+	max-width: 1200px;
+}
+
+div.vertical {
+	display: inline-flex;
+	padding: 12px 24px;
+	flex-direction: column;
+	align-items: flex-start;
+	gap: 24px;
+}
+
+i {
+	width: 20px;
+	height: 20px;
+	aspect-ratio: 1/1;
 }
 
 /* || Typography */
@@ -179,38 +211,6 @@ h6 {
 	font-style: normal;
 	font-weight: var(--type-font-weight-semibold, 600);
 	line-height: var(--line-height-body-lg, 24px); /* 120% */
-}
-
-/* || General styles */
-
-p {
-	font-family: "Fira Code", monospace;
-	width:700px;
-	line-height: 150%;
-}
-
-div.horizontal {
-	display: inline-flex;
-	align-items: flex-start;
-	align-content: flex-start;
-	gap: 40px;
-	align-self: stretch;
-	flex-wrap: wrap;
-	max-width: 1200px;
-}
-
-div.vertical {
-	display: inline-flex;
-	padding: 12px 24px;
-	flex-direction: column;
-	align-items: flex-start;
-	gap: 24px;
-}
-
-i {
-	width: 20px;
-	height: 20px;
-	aspect-ratio: 1/1;
 }
 
 /* || Input component */
