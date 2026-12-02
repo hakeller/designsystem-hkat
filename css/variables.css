@@ -236,10 +236,10 @@
   --color-surface-error-subtle-hover: var(--error-50);
   --color-surface-error: var(--error-600);
   --color-surface-error-hover: var(--error-700);
-  --color-surface-action-primary: var(--primary-500);
-  --color-surface-action-primary-hover: var(--primary-600);
-  --color-surface-action-default: var(--neutral-black);
-  --color-surface-action-default-hover: var(--neutral-700);
+  --color-surface-action: var(--primary-500);
+  --color-surface-action-hover: var(--primary-600);
+  --color-surface-action-primary: var(--neutral-black);
+  --color-surface-action-primary-hover: var(--neutral-700);
   --color-surface-action-subtle: var(--primary-100);
   --color-surface-action-subtle-hover: var(--primary-200);
   --color-surface-disabled: var(--neutral-100);
