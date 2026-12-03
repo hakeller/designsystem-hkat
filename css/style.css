@@ -34,53 +34,41 @@ div.vertical {
 
 /* || Typography */
 
+h1, h2, h3, h4, h5, h6 {
+	font-family: var(--type-font-family-heading);
+	font-weight: var(--type-font-weight-bold);
+}
+
 h1 {
-	font-family: var(--type-font-family-heading, "Noto Sans");
-	font-size: var(--font-size-heading-h1, 60px);
-	font-style: normal;
-	font-weight: var(--type-font-weight-bold, 700);
-	line-height: var(--line-height-heading-h1, 72px); /* 120% */
+	font-size: var(--font-size-heading-h1);
+	line-height: var(--line-height-heading-h1); /* 120% */
 }
 
 h2 {
-	font-family: var(--type-font-family-heading, "Noto Sans");
 	font-size: var(--font-size-heading-h2, 48px);
-	font-style: normal;
-	font-weight: var(--type-font-weight-bold, 700);
 	line-height: var(--line-height-heading-h2, 56px); /* 116.667% */
 }
 
 h3 {
-	font-family: var(--type-font-family-heading, "Noto Sans");
-	font-size: var(--font-size-heading-h3, 40px);
-	font-style: normal;
-	font-weight: var(--type-font-weight-bold, 700);
-	line-height: var(--line-height-heading-h3, 48px); /* 120% */
+	font-size: var(--font-size-heading-h3);
+	line-height: var(--line-height-heading-h3); /* 120% */
 	margin: 0px;
 }
 
 h4 {
-	font-family: var(--type-font-family-heading, "Noto Sans");
 	font-size: var(--font-size-heading-h4, 32px);
-	font-style: normal;
-	font-weight: var(--type-font-weight-bold, 700);
 	line-height: var(--line-height-heading-h4, 40px); /* 125% */
 	margin: 0px;
 }
 
 h5 {
-	font-family: var(--type-font-family-heading, "Noto Sans");
 	font-size: var(--font-size-heading-h5, 24px);
-	font-style: normal;
-	font-weight: var(--type-font-weight-bold, 700);
 	line-height: var(--line-height-heading-h5, 28px); /* 116.667% */
 	margin: 0px;
 }
 
 h6 {
-	font-family: var(--type-font-family-heading, "Noto Sans");
 	font-size: var(--font-size-heading-h6, 20px);
-	font-style: normal;
 	font-weight: var(--type-font-weight-bold, 700);
 	line-height: var(--line-height-heading-h6, 24px); /* 120% */
 }
@@ -291,7 +279,8 @@ label {
 	border-radius: var(--border-radius-md, 4px);
 	border: 1px solid var(--color-border-secondary, #B5B5B5);
 	background: var(--color-surface-primary, #FFF);
-
+	width: 100%;
+    box-sizing: border-box;
 }
 
 input::placeholder {
