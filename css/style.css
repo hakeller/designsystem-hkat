@@ -10,9 +10,8 @@ body {
 }
 
 
-.home {
+p {
 	font-family: "Fira Code", monospace;
-	width:700px;
 	line-height: 150%;
 }
 
@@ -20,10 +19,9 @@ div.horizontal {
 	display: inline-flex;
 	align-items: flex-start;
 	align-content: flex-start;
-	gap: 40px;
+	gap: 48px;
 	align-self: stretch;
 	flex-wrap: wrap;
-	max-width: 1200px;
 }
 
 div.vertical {
@@ -32,12 +30,6 @@ div.vertical {
 	flex-direction: column;
 	align-items: flex-start;
 	gap: 24px;
-}
-
-i {
-	width: 20px;
-	height: 20px;
-	aspect-ratio: 1/1;
 }
 
 /* || Typography */
@@ -252,7 +244,7 @@ label {
 }
 
 .form {
-	display: flex;;
+	display: flex;
 	padding: 40px;
 	flex-direction: column;
 	align-items: flex-start;
@@ -282,9 +274,10 @@ label {
 	flex-direction: column;
 	align-items: flex-start;
 	gap: 8px;
+	width: 100%;
 }
 
-input.field {
+.field {
 	display: flex;
 	padding: 12px;
 	align-items: center;
