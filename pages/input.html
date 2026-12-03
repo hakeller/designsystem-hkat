@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html>
+<head>
+<head>
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@300..700&family=Noto+Sans:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+	<link rel="stylesheet" href="../css/variables.css">
+	<link rel="stylesheet" href="../css/style.css">
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>input component</title>
+</head>
+
+<body>
+	<p class="p body-md-link">
+		<a href="../index.html">
+		<i class="fa-solid fa-arrow-left"></i>
+		Back to home
+		</a>
+	</p>
+	
+<div class="horizontal">
+	<div class="vertical">
+		<h5>label</h5>
+		<label>Label</label>
+		<label class="required">Label</label>
+		<label class="optional">Label</label>
+	</div>
+	
+	<div class="vertical">
+		<h5>field</h5>
+		<input class="input field" type="text" placeholder="Placeholder text">
+	</div>
+
+	<div class="vertical">
+		<h5>input</h5>
+			<div class="input-container">
+				<label for="first name" class="required">First name</label>
+	  			<input type="text" id="first name" name="first name" class="input field">
+	  			<div class="helper-text-container">
+	  				<i class="fa-solid fa-circle-info fa-xs"></i>
+	  				<p class="helper">This is helper text</p>
+	  			</div>
+	  		</div>	
+	</div>
+</div>
+
+	<div class="vertical">		
+		<h5>form</h5>
+		<form id="contact us" class="form">
+			<h4>Contact us</h4> 
+				<div class="form-container">
+					<div class="form-row">
+						<div class="input-container">
+							<label for="first name" class="required">First name</label>
+		  					<input type="text" id="first name" class="field">
+		  					<!--<div class="helper-text-container">
+	  							<i class="fa-solid fa-circle-info fa-xs"></i>
+	  							<p class="helper">This is helper text</p>
+	  						</div>-->
+	  					</div>	
+	  						
+	  					<div class="input-container">	
+	  						<label for="last name">Last name</label>
+	  						<input type="text" id="last name" class="field">
+	  						<!--<div class="helper-text-container">
+	  							<i class="fa-solid fa-circle-info fa-xs"></i>
+	  							<p class="helper">This is helper text</p>
+	  						</div>-->
+	  					</div>
+	  				</div>
+
+	  				<div class="form-row">
+						<div class="input-container">
+							<label for="email address" class="required">Email address</label>
+		  					<input type="text" id="email address" class="field">
+		  					<!--<div class="helper-text-container">
+	  							<i class="fa-solid fa-circle-info fa-xs"></i>
+	  							<p class="helper">This is helper text</p>
+	  						</div>-->
+	  					</div>	
+	  				</div>
+
+	  					<button class="button solid-action">
+							<!--<i class="fa-solid fa-arrow-left"></i>-->
+							Submit
+							<i class="fa-solid fa-arrow-right"></i>
+						</button>	
+				</div>
+		</form>
+	</div>
+	  
+	<script src="https://kit.fontawesome.com/88ef4c3fb3.js" crossorigin="anonymous"></script>	
+</body>
