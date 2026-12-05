@@ -1,7 +1,63 @@
-@import url("alias.css");
-
+/* || brand */
 :root {
---color-border-accent: var(--accent-500);
+	--color-blue-100: #e8eef4;
+	--color-blue-500: #185291;
+	--color-foundation-black: #000000;
+	--color-foundation-white: #ffffff;
+	--color-green-100: #e7f2e9;
+	--color-green-500: #147d27;
+	--color-grey-100: #f0f0f0;
+	--color-grey-200: #dadada;
+	--color-grey-300: #b5b5b5;
+	--color-grey-400: #909090;
+	--color-grey-500: #6b6b6b;
+	--color-grey-600: #505050;
+	--color-grey-700: #353535;
+	--color-grey-800: #1b1b1b;
+	--color-light-blue-200: #a5c8e0;
+	--color-light-blue-500: #1e75b1;
+	--color-light-blue-600: #185e8e;
+	--color-orange-100: #fbded7;
+	--color-orange-500: #ec5c36;
+	--color-pink-500: #e00951;
+	--color-red-25: #fcf2f2;
+	--color-red-50: #fae5e6;
+	--color-red-600: #a40007;
+	--color-red-700: #7b0005;
+}
+
+/* || alias */
+:root {
+	--accent-500: var(--color-pink-500);
+	--error-25: var(--color-red-25);
+	--error-50: var(--color-red-50);
+	--error-600: var(--color-red-600);
+	--error-700: var(--color-red-700);
+	--information-100: var(--color-blue-100);
+	--information-500: var(--color-blue-500);
+	--neutral-100: var(--color-grey-100);
+	--neutral-200: var(--color-grey-200);
+	--neutral-300: var(--color-grey-300);
+	--neutral-400: var(--color-grey-400);
+	--neutral-500: var(--color-grey-500);
+	--neutral-600: var(--color-grey-600);
+	--neutral-700: var(--color-grey-700);
+	--neutral-800: var(--color-grey-800);
+	--neutral-black: var(--color-foundation-black);
+	--neutral-white: var(--color-foundation-white);
+	--primary-100: var(--color-blue-100);
+	--primary-200: var(--color-light-blue-200);
+	--primary-500: var(--color-light-blue-500);
+	--primary-600: var(--color-light-blue-600);
+	--success-100: var(--color-green-100);
+	--success-500: var(--color-green-500);
+	--warning-100: var(--color-orange-100);
+	--warning-500: var(--color-orange-500);
+}
+
+/* || mapped */
+:root {
+	--color-border-accent: var(--accent-500);
 --color-border-action: var(--primary-500);
 --color-border-action-hover: var(--primary-600);
 --color-border-disabled: var(--neutral-300);
