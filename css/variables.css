@@ -26,10 +26,10 @@
 	--color-red-700: #7b0005;
 	--type-font-family-body: 'Noto Sans';
 	--type-font-family-heading: 'Noto Sans';
-	--type-font-weight-bold: 700px;
-	--type-font-weight-medium: 500px;
-	--type-font-weight-regular: 400px;
-	--type-font-weight-semibold: 600px;
+	--type-font-weight-bold: 700;
+	--type-font-weight-medium: 500;
+	--type-font-weight-regular: 400;
+	--type-font-weight-semibold: 600;
 	--scale-0: 0px;
 	--scale-25: 1px;
 	--scale-50: 2px;

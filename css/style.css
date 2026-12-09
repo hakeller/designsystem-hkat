@@ -6,7 +6,6 @@ body {
 	flex-direction: column;
 	align-items: flex-start;
 	gap: 40px;
-	font-family: "Noto Sans", sans-serif;
 }
 
 
@@ -34,6 +33,8 @@ div.vertical {
 
 /* || Typography */
 
+/* Headers */
+
 h1, h2, h3, h4, h5, h6 {
 	font-family: var(--type-font-family-heading);
 	font-weight: var(--type-font-weight-bold);
@@ -45,8 +46,8 @@ h1 {
 }
 
 h2 {
-	font-size: var(--font-size-heading-h2, 48px);
-	line-height: var(--line-height-heading-h2, 56px); /* 116.667% */
+	font-size: var(--font-size-heading-h2);
+	line-height: var(--line-height-heading-h2); /* 116.667% */
 }
 
 h3 {
@@ -56,151 +57,93 @@ h3 {
 }
 
 h4 {
-	font-size: var(--font-size-heading-h4, 32px);
-	line-height: var(--line-height-heading-h4, 40px); /* 125% */
+	font-size: var(--font-size-heading-h4);
+	line-height: var(--line-height-heading-h4); /* 125% */
 	margin: 0px;
 }
 
 h5 {
-	font-size: var(--font-size-heading-h5, 24px);
-	line-height: var(--line-height-heading-h5, 28px); /* 116.667% */
+	font-size: var(--font-size-heading-h5);
+	line-height: var(--line-height-heading-h5); /* 116.667% */
 	margin: 0px;
 }
 
 h6 {
-	font-size: var(--font-size-heading-h6, 20px);
-	font-weight: var(--type-font-weight-bold, 700);
-	line-height: var(--line-height-heading-h6, 24px); /* 120% */
+	font-size: var(--font-size-heading-h6);
+	line-height: var(--line-height-heading-h6); /* 120% */
+}
+
+
+/* Body */
+.important {
+
+}
+.body {
+	font-family: var(--type-font-family-body);
+	font-weight: var(--type-font-weight-regular);
 }
 
 .body-xs {
-	font-family: var(--type-font-family-body, "Noto Sans");
-	font-size: var(--font-size-body-xs, 12px);
-	font-style: normal;
-	font-weight: var(--type-font-weight-regular, 400);
-	line-height: var(--line-height-body-xs, 14px); /* 116.667% */
+	font-size: var(--font-size-body-xs);
+	line-height: var(--line-height-body-xs); /* 116.667% */
 }
 
 .body-sm {
-	font-family: var(--type-font-family-body, "Noto Sans");
-	font-size: var(--font-size-body-sm, 14px);
-	font-style: normal;
-	font-weight: var(--type-font-weight-regular, 400);
-	line-height: var(--line-height-body-sm, 16px); /* 114.286% */
+	font-size: var(--font-size-body-sm);
+	line-height: var(--line-height-body-sm); /* 114.286% */
 }
 
 .body-sm-link {
-	font-family: var(--type-font-family-body, "Noto Sans");
-	font-size: var(--font-size-body-sm, 14px);
-	font-style: normal;
-	font-weight: var(--type-font-weight-regular, 400);
-	line-height: var(--line-height-body-sm, 16px); /* 114.286% */
 	text-decoration-line: underline;
-	text-decoration-style: solid;
-	text-decoration-skip-ink: auto;
-	text-decoration-thickness: auto;
-	text-underline-offset: auto;
-	text-underline-position: from-font;
 }
 
 .body-sm-medium {
-	font-family: var(--type-font-family-body, "Noto Sans");
-	font-size: var(--font-size-body-sm, 14px);
-	font-style: normal;
-	font-weight: var(--type-font-weight-medium, 500);
-	line-height: var(--line-height-body-sm, 16px); /* 114.286% */
+	font-weight: var(--type-font-weight-medium);
 }
 
 .body-sm-semibold {
-	font-family: var(--type-font-family-body, "Noto Sans");
-	font-size: var(--font-size-body-sm, 14px);
-	font-style: normal;
-	font-weight: var(--type-font-weight-semibold, 600);
-	line-height: var(--line-height-body-sm, 16px); /* 114.286% */
+	font-weight: var(--type-font-weight-semibold);
 }
 
 .body-md {
-	font-family: var(--type-font-family-body, "Noto Sans");
-	font-size: var(--font-size-body-md, 16px);
-	font-style: normal;
-	font-weight: var(--type-font-weight-regular, 400);
-	line-height: var(--line-height-body-md, 20px); /* 125% */
+	font-size: var(--font-size-body-md);
+	line-height: var(--line-height-body-md); /* 125% */
 }
 
 .body-md-link {
-	font-family: var(--type-font-family-body, "Noto Sans");
-	font-size: var(--font-size-body-md, 16px);
-	font-style: normal;
-	font-weight: var(--type-font-weight-regular, 400);
-	line-height: var(--line-height-body-md, 20px); /* 125% */
 	text-decoration-line: underline;
-	text-decoration-style: solid;
-	text-decoration-skip-ink: auto;
-	text-decoration-thickness: auto;
-	text-underline-offset: auto;
-	text-underline-position: from-font;
 }
 
 .body-md-medium {
-	font-family: var(--type-font-family-body, "Noto Sans");
-	font-size: var(--font-size-body-md, 16px);
-	font-style: normal;
-	font-weight: var(--type-font-weight-medium, 500);
-	line-height: var(--line-height-body-md, 20px); /* 125% */
+	font-weight: var(--type-font-weight-medium);
 }
 
 .body-md-semibold {
-	font-family: var(--type-font-family-body, "Noto Sans");
-	font-size: var(--font-size-body-md, 16px);
-	font-style: normal;
-	font-weight: var(--type-font-weight-semibold, 600);
-	line-height: var(--line-height-body-md, 20px); /* 125% */
+	font-weight: var(--type-font-weight-semibold);
 }
 
 .body-lg {
-	font-family: var(--type-font-family-body, "Noto Sans");
-	font-size: var(--font-size-body-lg, 20px);
-	font-style: normal;
-	font-weight: var(--type-font-weight-regular, 400);
-	line-height: var(--line-height-body-lg, 24px); /* 120% */
+	font-size: var(--font-size-body-lg);
+	line-height: var(--line-height-body-lg); /* 120% */
 }
 
 .body-lg-link {
-	font-family: var(--type-font-family-body, "Noto Sans");
-	font-size: var(--font-size-body-lg, 20px);
-	font-style: normal;
-	font-weight: var(--type-font-weight-regular, 400);
-	line-height: var(--line-height-body-lg, 24px); /* 120% */
+	font-weight: var(--type-font-weight-regular);
 	text-decoration-line: underline;
-	text-decoration-style: solid;
-	text-decoration-skip-ink: auto;
-	text-decoration-thickness: auto;
-	text-underline-offset: auto;
-	text-underline-position: from-font;
 }
 
 .body-lg-medium {
-	font-family: var(--type-font-family-body, "Noto Sans");
-	font-size: var(--font-size-body-lg, 20px);
-	font-style: normal;
-	font-weight: var(--type-font-weight-medium, 500);
-	line-height: var(--line-height-body-lg, 24px); /* 120% */
+	font-weight: var(--type-font-weight-medium);
 }
 
 .body-lg-semibold {
-	font-family: var(--type-font-family-body, "Noto Sans");
-	font-size: var(--font-size-body-lg, 20px);
-	font-style: normal;
-	font-weight: var(--type-font-weight-semibold, 600);
-	line-height: var(--line-height-body-lg, 24px); /* 120% */
+	font-weight: var(--type-font-weight-semibold);
 }
 
 .helper {
-	font-family: var(--type-font-family-body, "Noto Sans");
-	font-size: var(--font-size-body-xs, 12px);
-	font-style: normal;
-	font-weight: var(--type-font-weight-regular, 400);
-	color: var(--color-text-helper, #6B6B6B);
+	font-size: var(--font-size-body-xs);
+	font-weight: var(--type-font-weight-regular);
+	color: var(--color-text-helper);
 	margin: 0px;
 }
 
@@ -210,12 +153,11 @@ label {
 	display: inline-flex;
 	align-items: center;
 	gap: 4px;
-	color: var(--color-text-secondary, #505050);
-	font-family: var(--type-font-family-body, "Noto Sans");
-	font-size: var(--font-size-body-xs, 12px);
-	font-style: normal;
-	font-weight: var(--type-font-weight-regular, 400);
-	line-height: var(--line-height-body-xs, 14px); /* 116.667% */
+	color: var(--color-text-secondary);
+	font-family: var(--type-font-family-body);
+	font-size: var(--font-size-body-xs);
+	font-weight: var(--type-font-weight-regular);
+	line-height: var(--line-height-body-xs); /* 116.667% */
 }
 
 .required::before {
